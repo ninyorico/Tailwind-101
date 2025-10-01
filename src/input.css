@@ -1,1 +1,25 @@
 @import "tailwindcss";
+
+.tomberts{
+    @apply bg-yellow-100 text-blue-950 rounded-xl shadow-lg p-5 flex flex-col items-center hover:scale-105 hover:shadow-2xl transition transform duration-300;
+}
+
+.tombeng{
+    @apply w-10 h-10 flex items-center justify-center bg-blue-900 text-yellow-100 rounded-full font-bold mb-3;
+}
+
+.paytal{
+
+}
+.picture{
+    @apply w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 lg:w-36 lg:h-36 rounded-full object-cover border-yellow-300 shadow-lg;
+}
+.bakgrawnd1{
+    @apply bg-gradient-to-r from-blue-900 via-blue-800 to-blue-950 text-stone-200 rounded-2xl font-sans shadow-2xl p-6 sm:p-8 md:p-10 lg:p-14 xl:p-20 m-4 sm:m-8 md:m-12 lg:m-16 xl:m-20;
+}
+.bakgrawnd2{
+    @apply bg-gradient-to-r from-blue-900 via-blue-800 to-blue-500 text-stone-200 rounded-2xl font-sans shadow-2xl p-6 sm:p-8 md:p-10 lg:p-14 xl:p-20 m-4 sm:m-8 md:m-12 lg:m-16 xl:m-20;
+}
+.siksyon2{
+    @apply text-center font-medium;
+}
